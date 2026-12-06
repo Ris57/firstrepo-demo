@@ -1,3 +1,4 @@
 # firstrepo-demo
 This is my first Git repository.
-AUthor - Rishav Raj
+<br>
+Author - Rishav Raj
